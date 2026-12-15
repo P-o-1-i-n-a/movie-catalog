@@ -1,4 +1,3 @@
-
 # Виртуальное окружение
 .venv/
 
@@ -6,8 +5,11 @@
 .env
 
 # Служебные файлы Python
-__pycache__/
+pycache/
 *.py[cod]
 
 # Кэш тестирования
 .pytest_cache/
+
+# Настройки IDE
+.idea/
